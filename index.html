@@ -1,433 +1,426 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Biomas Brasileiros</title>
 
+    <meta name="description" content="Conheça os seis biomas brasileiros, sua fauna, flora, curiosidades e biodiversidade.">
+
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/2909/2909767.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-
 <header>
+
     <nav class="container">
+
         <h1>🌿 Biomas Brasileiros</h1>
 
-
         <ul>
+
             <li><a href="#inicio">Início</a></li>
             <li><a href="#biomas">Biomas</a></li>
             <li><a href="#galeria">Galeria</a></li>
+            <li><a href="#estatisticas">Estatísticas</a></li>
             <li><a href="#quiz">Quiz</a></li>
             <li><a href="#contato">Contato</a></li>
+
         </ul>
 
+        <button id="tema" type="button">
+            🌙
+        </button>
 
-        <button id="tema">🌙</button>
     </nav>
+
 </header>
 
+<!-- HERO -->
 
-<section class="hero" id="inicio">
+<section id="inicio" class="hero">
+
     <div class="overlay"></div>
 
-
     <div class="hero-content">
-        <h2>Conheça os Biomas do Brasil</h2>
 
+        <h2>Conheça a riqueza natural do Brasil</h2>
 
         <p>
-            Descubra a riqueza da fauna, flora e dos ecossistemas brasileiros.
+            Descubra os biomas brasileiros, sua fauna, flora e importância para o planeta.
         </p>
-
 
         <a href="#biomas" class="btn">
             Explorar
         </a>
+
     </div>
+
 </section>
 
+<!-- BIOMAS -->
 
 <section id="biomas" class="container">
 
+<h2 class="titulo">Biomas Brasileiros</h2>
 
-    <h2 class="titulo">Biomas Brasileiros</h2>
+<div class="cards">
 
+<article class="card">
 
-    <div class="cards">
+<img
+src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800"
+alt="Floresta Amazônica"
+loading="lazy">
 
+<div class="card-body">
 
-        <article class="card">
-            <img src="img/amazonia.jpg" alt="Amazônia">
+<h3>Amazônia</h3>
 
+<p>
+Maior floresta tropical do planeta.
+Abriga milhões de espécies.
+</p>
 
-            <div class="card-body">
-
-
-                <h3>Amazônia</h3>
-
-
-                <p>
-                    Maior floresta tropical do planeta e uma das maiores reservas de biodiversidade.
-                </p>
-
-
-                <button class="btn saibaMais">
-                    Saiba mais
-                </button>
-
-
-            </div>
-        </article>
-
-
-        <article class="card">
-            <img src="img/cerrado.jpg" alt="Cerrado">
-
-
-            <div class="card-body">
-
-
-                <h3>Cerrado</h3>
-
-
-                <p>
-                    Conhecido como a savana brasileira, possui enorme diversidade de espécies.
-                </p>
-
-
-                <button class="btn saibaMais">
-                    Saiba mais
-                </button>
-
-
-            </div>
-        </article>
-
-
-        <article class="card">
-            <img src="img/caatinga.jpg" alt="Caatinga">
-
-
-            <div class="card-body">
-
-
-                <h3>Caatinga</h3>
-
-
-                <p>
-                    Bioma exclusivamente brasileiro adaptado ao clima semiárido.
-                </p>
-
-
-                <button class="btn saibaMais">
-                    Saiba mais
-                </button>
-
-
-            </div>
-        </article>
-
-
-        <article class="card">
-            <img src="img/mata-atlantica.jpg" alt="Mata Atlântica">
-
-
-            <div class="card-body">
-
-
-                <h3>Mata Atlântica</h3>
-
-
-                <p>
-                    Um dos biomas mais ameaçados do Brasil e extremamente rico em biodiversidade.
-                </p>
-
-
-                <button class="btn saibaMais">
-                    Saiba mais
-                </button>
-
-
-            </div>
-        </article>
-
-
-        <article class="card">
-            <img src="img/pantanal.jpg" alt="Pantanal">
-
-
-            <div class="card-body">
-
-
-                <h3>Pantanal</h3>
-
-
-                <p>
-                    Maior planície alagável do mundo, conhecida pela abundância de animais.
-                </p>
-
-
-                <button class="btn saibaMais">
-                    Saiba mais
-                </button>
-
-
-            </div>
-        </article>
-
-
-        <article class="card">
-            <img src="img/pampa.jpg" alt="Pampa">
-
-
-            <div class="card-body">
-
-
-                <h3>Pampa</h3>
-
-
-                <p>
-                    Campos naturais presentes principalmente no sul do Brasil.
-                </p>
-
-
-                <button class="btn saibaMais">
-                    Saiba mais
-                </button>
-
-
-            </div>
-        </article>
-
-
-    </div>
-
-
-</section>
-
-
-<section id="galeria">
-
-
-    <div class="container">
-
-
-        <h2 class="titulo">
-            Galeria
-        </h2>
-
-
-        <div class="galeria">
-
-
-            <img src="img/galeria1.jpg" alt="">
-            <img src="img/galeria2.jpg" alt="">
-            <img src="img/galeria3.jpg" alt="">
-            <img src="img/galeria4.jpg" alt="">
-            <img src="img/galeria5.jpg" alt="">
-            <img src="img/galeria6.jpg" alt="">
-
-
-        </div>
-
-
-    </div>
-
-
-</section>
-
-
-<section class="estatisticas">
-
-
-    <div class="container">
-
-
-        <h2 class="titulo">
-            Estatísticas
-        </h2>
-
-
-        <canvas id="grafico"></canvas>
-
-
-    </div>
-
-
-</section>
-
-
-<section id="quiz">
-
-
-    <div class="container">
-
-
-        <h2 class="titulo">
-            Quiz
-        </h2>
-
-
-        <div class="quiz-box">
-
-
-            <h3 id="pergunta">
-                Pergunta aparecerá aqui
-            </h3>
-
-
-            <div id="respostas"></div>
-
-
-            <button id="proxima" class="btn">
-                Próxima
-            </button>
-
-
-        </div>
-
-
-    </div>
-
-
-</section>
-
-
-<section class="curiosidades">
-
-
-    <div class="container">
-
-
-        <h2 class="titulo">
-            Curiosidades
-        </h2>
-
-
-        <div class="cards">
-
-
-            <div class="card">
-                <h3>🌳 Amazônia</h3>
-                <p>Possui milhões de espécies de plantas e animais.</p>
-            </div>
-
-
-            <div class="card">
-                <h3>🦜 Pantanal</h3>
-                <p>É considerado um dos melhores lugares do mundo para observação de aves.</p>
-            </div>
-
-
-            <div class="card">
-                <h3>🌵 Caatinga</h3>
-                <p>É o único bioma exclusivamente brasileiro.</p>
-            </div>
-
-
-        </div>
-
-
-    </div>
-
-
-</section>
-
-
-<section id="contato">
-
-
-    <div class="container">
-
-
-        <h2 class="titulo">
-            Contato
-        </h2>
-
-
-        <form>
-
-
-            <input
-                type="text"
-                placeholder="Nome"
-            >
-
-
-            <input
-                type="email"
-                placeholder="Email"
-            >
-
-
-            <textarea
-                placeholder="Mensagem">
-            </textarea>
-
-
-            <button class="btn">
-                Enviar
-            </button>
-
-
-        </form>
-
-
-    </div>
-
-
-</section>
-
-
-<footer>
-
-
-    <p>
-        © 2026 • Projeto Educacional sobre os Biomas Brasileiros
-    </p>
-
-
-    <button id="topo">
-        ↑ Voltar ao topo
-    </button>
-
-
-</footer>
-
-
-<div id="modal" class="modal">
-
-
-    <div class="modal-content">
-
-
-        <span class="fechar">&times;</span>
-
-
-        <h2 id="tituloModal"></h2>
-
-
-        <p id="textoModal"></p>
-
-
-    </div>
-
+<button class="btn saibaMais" type="button">
+Saiba mais
+</button>
 
 </div>
 
+</article>
+
+<article class="card">
+
+<img
+src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800"
+alt="Cerrado"
+loading="lazy">
+
+<div class="card-body">
+
+<h3>Cerrado</h3>
+
+<p>
+Conhecido como a savana brasileira.
+Possui enorme biodiversidade.
+</p>
+
+<button class="btn saibaMais" type="button">
+Saiba mais
+</button>
+
+</div>
+
+</article>
+
+<article class="card">
+
+<img
+src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800"
+alt="Caatinga"
+loading="lazy">
+
+<div class="card-body">
+
+<h3>Caatinga</h3>
+
+<p>
+Único bioma exclusivamente brasileiro.
+Adaptado ao clima semiárido.
+</p>
+
+<button class="btn saibaMais" type="button">
+Saiba mais
+</button>
+
+</div>
+
+</article>
+
+<article class="card">
+
+<img
+src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=800"
+alt="Mata Atlântica"
+loading="lazy">
+
+<div class="card-body">
+
+<h3>Mata Atlântica</h3>
+
+<p>
+Um dos biomas mais ricos e ameaçados do Brasil.
+</p>
+
+<button class="btn saibaMais" type="button">
+Saiba mais
+</button>
+
+</div>
+
+</article>
+
+<article class="card">
+
+<img
+src="https://images.unsplash.com/photo-1473773508845-188df298d2d1?w=800"
+alt="Pantanal"
+loading="lazy">
+
+<div class="card-body">
+
+<h3>Pantanal</h3>
+
+<p>
+Maior planície alagável do planeta.
+</p>
+
+<button class="btn saibaMais" type="button">
+Saiba mais
+</button>
+
+</div>
+
+</article>
+
+<article class="card">
+
+<img
+src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800"
+alt="Pampa"
+loading="lazy">
+
+<div class="card-body">
+
+<h3>Pampa</h3>
+
+<p>
+Campos naturais predominantes no sul do Brasil.
+</p>
+
+<button class="btn saibaMais" type="button">
+Saiba mais
+</button>
+
+</div>
+
+</article>
+
+</div>
+
+</section>
+
+<!-- GALERIA -->
+
+<section id="galeria">
+
+<div class="container">
+
+<h2 class="titulo">Galeria</h2>
+
+<div class="galeria">
+
+<img src="https://picsum.photos/400/300?1" alt="Natureza brasileira" loading="lazy">
+
+<img src="https://picsum.photos/400/300?2" alt="Fauna brasileira" loading="lazy">
+
+<img src="https://picsum.photos/400/300?3" alt="Florestas" loading="lazy">
+
+<img src="https://picsum.photos/400/300?4" alt="Paisagens" loading="lazy">
+
+<img src="https://picsum.photos/400/300?5" alt="Vegetação" loading="lazy">
+
+<img src="https://picsum.photos/400/300?6" alt="Biomas brasileiros" loading="lazy">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ESTATÍSTICAS -->
+
+<section id="estatisticas">
+
+<div class="container">
+
+<h2 class="titulo">Estatísticas</h2>
+
+<canvas
+id="grafico"
+aria-label="Gráfico sobre os biomas brasileiros">
+</canvas>
+
+</div>
+
+</section>
+
+<!-- QUIZ -->
+
+<section id="quiz">
+
+<div class="container">
+
+<h2 class="titulo">Quiz</h2>
+
+<div class="quiz-box">
+
+<h3 id="pergunta">
+Pergunta aparecerá aqui
+</h3>
+
+<div id="respostas"></div>
+
+<button id="proxima" class="btn" type="button">
+Próxima
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CURIOSIDADES -->
+
+<section class="curiosidades">
+
+<div class="container">
+
+<h2 class="titulo">
+Curiosidades
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>🌳 Amazônia</h3>
+
+<p>
+Produz grande parte do oxigênio e regula o clima do planeta.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🦜 Pantanal</h3>
+
+<p>
+Abriga mais de 650 espécies de aves.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>🌵 Caatinga</h3>
+
+<p>
+É o único bioma encontrado exclusivamente no Brasil.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTATO -->
+
+<section id="contato">
+
+<div class="container">
+
+<h2 class="titulo">
+Contato
+</h2>
+
+<form autocomplete="on">
+
+<label for="nome">Nome</label>
+
+<input
+id="nome"
+type="text"
+placeholder="Digite seu nome"
+required>
+
+<label for="email">Email</label>
+
+<input
+id="email"
+type="email"
+placeholder="Digite seu email"
+required>
+
+<label for="mensagem">Mensagem</label>
+
+<textarea
+id="mensagem"
+placeholder="Digite sua mensagem"
+required></textarea>
+
+<button class="btn" type="submit">
+Enviar
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- RODAPÉ -->
+
+<footer>
+
+<p>
+© 2026 • Projeto Educacional sobre os Biomas Brasileiros
+</p>
+
+<button id="topo" type="button">
+↑ Voltar ao topo
+</button>
+
+</footer>
+
+<!-- MODAL -->
+
+<div
+id="modal"
+class="modal"
+role="dialog"
+aria-modal="true"
+aria-labelledby="tituloModal">
+
+<div class="modal-content">
+
+<span class="fechar">&times;</span>
+
+<h2 id="tituloModal"></h2>
+
+<p id="textoModal"></p>
+
+</div>
+
+</div>
 
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
-
 <script src="js/script.js"></script>
-
 
 </body>
 </html>
